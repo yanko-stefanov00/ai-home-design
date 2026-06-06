@@ -1,0 +1,13 @@
+package com.homeai.interior_ai;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class InteriorAiApplication {
+
+	static void main(String[] args) {
+		SpringApplication.run(InteriorAiApplication.class, args);
+	}
+
+}
